@@ -45,3 +45,22 @@ Se realizan escaneos semanales de las vulnerabilidades escaneadas.
 
 ### Sábado (libre)
 ### Domingo (libre)
+
+## Agregar un nuevo escaneo
+Todos los escaneos deben ser ejecutados en modo root, para lo cual se crearon varios crontab que se ejecutan modo root para evitar realizar un cambio de privilegios inseguro.
+
+### Crontab
+Los scripts están desarrollados en Bash, se encuentran en la carpeta /usr/bin/local. Los datos obtenidos son almacenados en la carpeta /home/<eacha>/escaneos/<fecha-del-escaneo>, necesitan del archivo `chilean_ipv4.csv` que contiene las ips asociadas a Chile según ripe.
+
+### ZMap
+Para escanear si los equipos chilenos mantienen un puerto especifico abierto se utiliza ZMap de la siguiente manera:
+```sh
+usr/sbin/zmap -i ens192 -B 20M -p <port> -w ../../chilean_ipv4.csv -o <output-file>.csv &> <log-file>.log
+```
+
+### Security Grabber
+Para realizar una segunda revisión a los equipos, se utiliza el programa Security Grabber, se debe ejecutar siempre después de la correspondiente ejecución de ZMap para obtener datos mas fiables:
+```sh
+/usr/bin/java -Xmx3g -jar /usr/local/bin/Grabber.jar --port=<port> --input=<zmap-output-file>.csv 
+--output=<output-file>.json --module=<module-to-test> --outputModule=JSON --threads=2000 &> <log-file>.log
+```
