@@ -1,1 +1,1 @@
-Welcome to the Grabber wiki!
+# Security Grabber
