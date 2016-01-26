@@ -33,6 +33,8 @@ Se realizan escaneos semanales de las vulnerabilidades escaneadas.
 * NetBus (port 12345)
 * Sub7 (port 27374)
 * Back Orifice (port 31337)
+* Atlas Ripe Botnet (port 6667)
+* Atlas Ripe Botnet (port 7000)
 
 ### Viernes
 * FTP (port 21)
