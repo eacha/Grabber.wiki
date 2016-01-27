@@ -1,4 +1,4 @@
-Se realizan escaneos semanales de las vulnerabilidades escaneadas.
+Se realizan escaneos semanales de las vulnerabilidades.
 
 ## Cronograma de escaneo
 ### Lunes
