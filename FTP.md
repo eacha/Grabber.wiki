@@ -1,4 +1,6 @@
 ## FTP
-**PORT: 21**
+### Puertos
+Puertos estudiados 21
 
-**Descripción:**  Abre una conexión con el servidor y lee el mensaje de bienvenida
+###Descripción
+Abre una conexión con el servidor y lee el mensaje de bienvenida
