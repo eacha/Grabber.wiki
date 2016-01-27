@@ -5,9 +5,8 @@ Security Grabber esta formado por varios módulos, que contienen las distintas p
 * [FTP](https://github.com/eacha/Grabber/wiki/FTP)
 * [HTTP](https://github.com/eacha/Grabber/wiki/HTTP)
 * [HTTPS](https://github.com/eacha/Grabber/wiki/HTTPS)
-* Input
-* Mail
-* Output
+* [Input-Output](https://github.com/eacha/Grabber/wiki/Input---Output)
+* [Mail](https://github.com/eacha/Grabber/wiki/Mail)
 * SSH
 * TLS
 
