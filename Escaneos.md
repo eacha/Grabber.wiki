@@ -20,6 +20,13 @@ Se realizan escaneos semanales de las vulnerabilidades.
 * VNC Server (port 5500)
 * VNC Server (port 5900)
 * VNC OVER HTTP (port 5800)
+* NNTP (port 119)
+* BGP (port 179)
+* WHOIS (port 43/TCP)
+* WHOIS (port 43/UDP)
+* DNS (port 53/UDP)
+* NTP (port 123/UDP)
+* RIP (port 520/UDP)
 
 ### Jueves
 * MyDoom (port 1080)
@@ -42,6 +49,9 @@ Se realizan escaneos semanales de las vulnerabilidades.
 * CUPS (port 631)
 * MySQL (port 3306)
 * PostgreSQL (port 5432)
+* MongoDB (port 27018)
+* Microsoft SQL (port 1433)
+* Telnet (port 23)
 
 ### Sábado (libre)
 ### Domingo (libre)
